@@ -3,7 +3,7 @@ Say adds a new line at the end (\n). Requires you to predeclare it - whatever th
 Print just prints. You'll see the next line appear directly after. **Print seems to appears last in code with both say and print? I'm not sure what the behavior is with placement.** 
 For example:
 
-`print "Sup dawg.";   `
+`print "Sup dawg.";   \n`
 `say` STDERR "Sup diggity.";
 
 ## My - Declare a variable
