@@ -13,6 +13,7 @@ Declare a variable by starting the command with 'my.' The $ signals the start of
 ## @ARGV
 An array of command line arguments provided by Perl. All command line arguments are put into the variable.
 The first argument is argv[0]. It seems like ARGV creates a kind of hotspot in the command line. When the user types input into that spot, the code can view and use the input for whatever purpose in the code.
+
 `my $name = $ARGV[$name];` 
  
 `say STDERR "Hello $name";`
@@ -21,6 +22,7 @@ The first argument is argv[0]. It seems like ARGV creates a kind of hotspot in t
 Stands for standard input - how the user communicates with the machine through the keyboard (or other input if redirected). 
 @STDIN pauses the code execution and asks for input from the user. Empty carrots signal input from the user.
 say STDERR "What's the most annoying word to you?";
+
 `$annoying = <>;` 
  
 `say STDERR "$annoying$annoying$annoying$annoying"`
